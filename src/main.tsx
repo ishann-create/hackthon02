@@ -1,3 +1,4 @@
+import { runAudit } from "./runAudit";
 import React, { useState, useEffect } from "react";
 import { createRoot } from "react-dom/client";
 import {
@@ -78,7 +79,7 @@ function App() {
         connect(r.ai);
         setBundle(!!r.bundle);
       })
-      .catch(() => toast("Audit service unavailable"));
+      .catch(() => connect(false));
   }, []);
   useEffect(() => {
     if (message) {
@@ -147,23 +148,7 @@ function App() {
         : "Running mathematical and rule-based checks",
     );
     try {
-      const r = await fetch("/api/audit", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({
-          problem: p,
-          budget: settings.budget,
-          ai: online,
-        }),
-        signal: AbortSignal.timeout(70000),
-      });
-      const data = await r.json();
-      if (!r.ok) throw Error(data.error);
-      if (online && !data.ai && !data.error) {
-        connect(false);
-        data.error =
-          "Gemini is no longer configured. Local checks are preserved.";
-      }
+      const data = await runAudit(p, settings.budget, online);
       const id = retry || crypto.randomUUID();
       persist([
         { ...data, id, p, previous, date: new Date().toISOString() },
@@ -174,7 +159,7 @@ function App() {
       toast(
         e.message?.startsWith("Problem") || e.message?.startsWith("Too many")
           ? e.message
-          : "Audit failed. Check the service connection and try again.",
+          : "Could not prepare this report. Check the problem fields and try again.",
       );
     } finally {
       wait("");

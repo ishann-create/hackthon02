@@ -8,5 +8,5 @@
     "skipLibCheck": true,
     "esModuleInterop": true
   },
-  "include": ["src", "server", "tests", "vite.config.ts"]
+  "include": ["api", "src", "server", "tests", "vite.config.ts"]
 }

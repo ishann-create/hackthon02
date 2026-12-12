@@ -1,0 +1,11 @@
+{
+  "framework": "vite",
+  "outputDirectory": "dist",
+  "rewrites": [
+    { "source": "/new", "destination": "/index.html" },
+    { "source": "/history", "destination": "/index.html" },
+    { "source": "/compare", "destination": "/index.html" },
+    { "source": "/settings", "destination": "/index.html" },
+    { "source": "/report/:id", "destination": "/index.html" }
+  ]
+}
