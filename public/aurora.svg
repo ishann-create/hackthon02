@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 720" preserveAspectRatio="none">
+<defs>
+<linearGradient id="sky" x2=".95" y2=".6"><stop stop-color="#1b1462"/><stop offset=".28" stop-color="#4525bc"/><stop offset=".63" stop-color="#9556fd"/><stop offset=".85" stop-color="#ff88c5"/><stop offset="1" stop-color="#ffb68e"/></linearGradient>
+<linearGradient id="iris" x2=".8" y2=".55"><stop stop-color="#171362"/><stop offset=".7" stop-color="#642adb"/><stop offset="1" stop-color="#ff73da"/></linearGradient>
+<linearGradient id="blue" x1="0" y1=".2" x2="1" y2=".6"><stop stop-color="#0c1c77"/><stop offset=".56" stop-color="#3028c2"/><stop offset=".83" stop-color="#417cff"/><stop offset="1" stop-color="#75e7ff"/></linearGradient>
+<linearGradient id="deep" x1=".6" y1="0" x2=".46" y2="1"><stop stop-color="#784efa"/><stop offset=".3" stop-color="#262db6"/><stop offset=".78" stop-color="#101663"/><stop offset="1" stop-color="#321490"/></linearGradient>
+<linearGradient id="tide" x2="1" y2=".1"><stop stop-color="#652573"/><stop offset=".55" stop-color="#5317be"/><stop offset=".8" stop-color="#4931fb"/><stop offset="1" stop-color="#5088ff"/></linearGradient>
+</defs>
+<path fill="url(#sky)" d="M0 0H1440V720H0z"/>
+<path fill="url(#iris)" d="M0 0H644C871 50 865 365 1130 345S1360 140 1440 106V720H0Z"/>
+<path fill="url(#blue)" d="M0 73C473 -72 752 637 1129 371 1262 277 1333 254 1440 236V720H0Z"/>
+<path fill="url(#deep)" d="M0 60C510 96 639 591 1062 435 1223 376 1342 369 1440 414V720H0Z"/>
+<path fill="url(#tide)" d="M0 526C385 300 870 846 1213 515 1300 431 1364 403 1440 382V720H0Z"/>
+</svg>
