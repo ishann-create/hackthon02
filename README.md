@@ -1,4 +1,14 @@
-# AlgoLens AI
+<div align="center">
+
+<img src="docs/banner.svg" alt="AlgoLens AI: Find flaws before contestants do" width="100%">
+
+<img src="https://img.shields.io/badge/TypeScript-14100e?style=for-the-badge&labelColor=14100e&color=a3e635" alt="TypeScript"> <img src="https://img.shields.io/badge/React-14100e?style=for-the-badge&labelColor=14100e&color=a3e635" alt="React"> <img src="https://img.shields.io/badge/Vite-14100e?style=for-the-badge&labelColor=14100e&color=a3e635" alt="Vite"> <img src="https://img.shields.io/badge/Express-14100e?style=for-the-badge&labelColor=14100e&color=a3e635" alt="Express"> <img src="https://img.shields.io/badge/Gemini-14100e?style=for-the-badge&labelColor=14100e&color=a3e635" alt="Gemini">
+
+</div>
+
+![AlgoLens AI screenshot](docs/screenshot.png)
+
+---
 
 **Find flaws before contestants do.** HOLOCRON 2026 · Problem statement 3
 
